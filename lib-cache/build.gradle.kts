@@ -27,7 +27,7 @@ kotlin {
         commonMain.dependencies  {
             implementation(kotlin("stdlib-common"))
             api(projects.libIhttpCore)
-            implementation(libs.openeel.opds.model)
+            implementation(libs.webpubmanifest.webpub.model)
             implementation(libs.openeel.xapi.core)
             implementation(projects.libIhttpIostreams)
             implementation(projects.libXxhash)
